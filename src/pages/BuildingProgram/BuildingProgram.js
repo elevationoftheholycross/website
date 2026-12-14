@@ -9,9 +9,9 @@ import Profile from '../../components/Profile';
 import AplosModal from '../../components/AplosModal';
 
 const PROGRESS_VALUES = {
-  annualProgress: 63126.82,
-  annualGoal: 125000,
-  total: 1087300.64,
+  annualProgress: 122300,
+  annualGoal: 150000,
+  total: 1241864,
   monthsRemaining: 1,
   donors: 50
 }
