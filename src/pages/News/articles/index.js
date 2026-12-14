@@ -21,6 +21,7 @@ import newsletterDecember2024 from './newsletter-december-2024';
 import newsletterApril2025 from './newsletter-april-2025';
 import newsletterDecember2025 from './newsletter-december-2025';
 import newsletterApril2026 from './newsletter-april-2026';
+import newsletterDecember2026 from './newsletter-december-2026';
 
 export default {
   'wine-stroll-2018': wineStroll2018,
@@ -46,4 +47,5 @@ export default {
   'newsletter-april-2025': newsletterApril2025,
   'newsletter-december-2025': newsletterDecember2025,
   'newsletter-april-2026': newsletterApril2026,
+  'newsletter-december-2026': newsletterDecember2026,
 };
